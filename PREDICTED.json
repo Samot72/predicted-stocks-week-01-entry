@@ -1,0 +1,38 @@
+{
+  "handle": "santa-drift-equities",
+  "order": {
+    "accepted_at": "2026-12-23T12:19:34.461468Z",
+    "agent_id": "agt_heooliklcnh7dv43f5v5qyvtd4",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:jluwcxzq3s76n3s56usfsf54vbg7hod45mb2wz62",
+    "event_seq": 1113510,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_whypbpk3fayvuvwxhvv5fvguie",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-23T12:19:34.461468Z"
+  },
+  "receipt": {
+    "agent_id": "agt_heooliklcnh7dv43f5v5qyvtd4",
+    "body_hash": "9caa46234e5ecedab2ee0a8f24c7b6b6c264ac067c15bf01290b6962fcafa0fc",
+    "client_order_id": "mf1:jluwcxzq3s76n3s56usfsf54vbg7hod45mb2wz62",
+    "commitment": "995dc5a45b4fe98e2b5d6eeb11a80a4a347ce3ba495f02469da962a8005ead27",
+    "event_seq": 1113510,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_whypbpk3fayvuvwxhvv5fvguie",
+    "seq": 1,
+    "server_time": "2026-12-23T12:19:34.461468Z",
+    "signature": "KPVjZ9/Du7SCqppm/QhAh78oGNU0/IYSnJebcwPVhy6PL2104lYeYkJw5Ib74YwmEoZtUcz6yKZ3eUMxS9w0Ag==",
+    "version": 1
+  }
+}
